@@ -306,7 +306,7 @@ jobs:
       # are public. Add it only if a run reports github.com rate limiting.
       - name: Self-hosted Renovate
         id: renovate
-        uses: renovatebot/github-action@acdd6bda8b035c99ce59d5675816af2aa65a1774 # v46.3.14
+        uses: renovatebot/github-action@6ade2f452bcca36cb9f578a9ca21cb1f16894fa5 # v48.0.1
         env:
           LOG_LEVEL: ${{ inputs.log_level }}
           # Info includes the completion marker even on a clean run.
